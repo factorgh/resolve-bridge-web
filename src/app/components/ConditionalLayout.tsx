@@ -8,7 +8,12 @@ const STANDALONE_ROUTES = ['/portal', '/login', '/get-started', '/download', '/a
 
 export default function ConditionalLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isStandalone = STANDALONE_ROUTES.some((r) => pathname === r || pathname.startsWith(r + '/'));
+    // The new landing page (/) ships with its own header/footer from the
+    // stakeholder design. The previous landing page lives on at /v1 and,
+    // like every other page, uses the shared Navbar/Footer.
+    const isStandalone =
+        pathname === '/' ||
+        STANDALONE_ROUTES.some((r) => pathname === r || pathname.startsWith(r + '/'));
 
   if (isStandalone) {
     return <>{children}</>;
