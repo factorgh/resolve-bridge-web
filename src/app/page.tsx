@@ -158,11 +158,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      {/* ------------------------- Notice bar ------------------------- */}
-      <p className="bg-[#0b121f] px-4 py-2 text-center text-xs font-medium text-slate-300 border-b border-white/5">
-        Illustrative financial products, not live offers
-      </p>
-
       {/* --------------------------- Header --------------------------- */}
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#04080f]/95 backdrop-blur-lg">
         <div className="mx-auto flex h-[72px] w-full max-w-[1240px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
